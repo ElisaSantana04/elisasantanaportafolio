@@ -1,0 +1,164 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body{
+	font-family: verdana;
+}
+
+.contenedor{
+	width: 80%;
+	margin: 0 auto;
+}
+
+header menu{
+	background: rgba(20, 20, 20, 0.5);
+	padding: 10px 20px;
+	color: white;
+
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+}
+
+header nav a{
+	color: #d3d3d3;
+	text-decoration: none;
+	display: inline-block;
+	margin: 10px;
+	padding: 10px;
+    border-bottom: 3px solid transparent;
+}
+
+header{
+	width: 100%;
+	background: url("../img/fondo.jpg");
+	height: 100vh;
+    background-size: cover;
+}
+
+header nav a:hover{
+    color: purple;
+    border-bottom: 3px solid purple;
+}
+
+main{
+	padding: 20px;
+}
+
+main .acercademi .foto{
+	width: 100px;
+	height: 100px;
+	background: blue;
+	border-radius: 100%;
+	margin: 15px auto;
+}
+
+main .acercademi .texto{
+	text-align: center;
+}
+
+main .acercademi h3{
+	margin: 15px;
+}
+
+main .foto img{
+	width: 100px;
+	height: 100px;
+    border-radius: 100%;
+    border: 2px solid purple;
+}
+
+.contacto .nombre, .contacto .correo, .contacto textarea{
+	padding: 10px;
+	outline: none;
+	border: none;
+	border-bottom: 3px solid #b5b5b5;
+}
+
+.contacto .nombre, .contacto .correo{
+	width: 45%;
+	margin: 10px;
+}
+
+.contacto textarea{
+	min-width: 95%;
+	max-width: 95%;
+
+	min-height: 100px;
+	max-height: 300px;
+}
+
+.contacto .boton{
+	background: purple;
+	padding: 10px 25px;
+	color: white;
+	outline: none;
+	border: none;
+	margin: 25px;
+}
+
+main form{
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.contacto .nombre:focus,
+.contacto .correo:focus,
+.contacto textarea:focus{
+	border-bottom: 3px solid #3C768D;
+	transition: 0.8s;
+}
+
+.contacto h3{
+	text-align: center;
+	margin: 25px;
+}
+
+.portafolio{
+	text-align: center;
+	padding: 20px;
+}
+
+.portafolio .imagen{
+	width: 250px;
+	height: 250px;
+	background: black;
+	margin: 10px;
+}
+
+.portafolio .galeria{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+}
+
+.portafolio .galeria img{
+	width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    border: 3px solid purple;
+}
+
+.portafolio .galeria img:hover{
+	opacity: 1;
+}
+
+footer{
+	color: white;
+	background: rgb(20, 20, 20);
+	padding: 25px;
+	text-align: center;
+}
+
+footer a{
+    font-size: 25px;
+    color: #b5b5b5;
+    margin: 15px;
+    display: inline-block;
+}
+
